@@ -34,8 +34,8 @@
     "rxjs": "^6.3.3",
     "ts-node": "^8.6.2",
     "typescript": "^5.0.2",
-    "webpack": "^5.76.3",
-    "ws": " ^6.0.0"
+    "webpack": "^5.104.1",
+    "ws": "^6.2.4"
   },
   "scripts": {
     "preclean": "cd .. && yarn run build",
@@ -54,7 +54,7 @@
     "sauce": "yarn run test:sauce"
   },
   "resolutions": {
-    "lodash": ">=4.17.21",
+    "lodash": ">=4.18.1",
     "ua-parser-js": "^0.7.30",
     "minimist": ">=1.2.6",
     "ws": ">=7.4.6"
